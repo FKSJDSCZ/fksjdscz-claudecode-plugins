@@ -1,0 +1,26 @@
+{
+  "name": "fksjdscz-claudecode-plugins",
+  "version": "1.0.0",
+  "description": "ClaudeCode marketplace for personal use.",
+  "owner": {
+    "name": "FKSJDSCZ"
+  },
+  "plugins": [
+    {
+      "name": "windows-notifier",
+      "source": "./plugins/windows-notifier",
+      "description": "Windows Toast notifications using an existing BurntToast installation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FKSJDSCZ"
+      },
+      "repository": "https://github.com/FKSJDSCZ/fksjdscz-claudecode-plugins",
+      "keywords": [
+        "windows",
+        "notifications",
+        "hooks",
+        "burnttoast"
+      ]
+    }
+  ]
+}

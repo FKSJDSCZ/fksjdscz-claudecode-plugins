@@ -1,0 +1,14 @@
+{
+  "name": "windows-notifier",
+  "description": "Windows Toast notifications using an existing BurntToast installation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "FKSJDSCZ"
+  },
+  "keywords": [
+    "windows",
+    "notifications",
+    "hooks",
+    "burnttoast"
+  ]
+}
